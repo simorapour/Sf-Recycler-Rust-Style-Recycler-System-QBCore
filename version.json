@@ -1,0 +1,17 @@
+{
+    "version": "1.0.0",
+    "changelog": [
+        "Initial release",
+        "Rust-style recycler system",
+        "4 recycler machine locations",
+        "Loot trash dumpsters and bins",
+        "3D distance-based sound",
+        "Animated prop swap",
+        "Database-backed state persistence",
+        "Discord webhook logs",
+        "Multi-inventory support (ox_inventory, qs-inventory, QBCore)",
+        "Multi-target support (ox_target, qb-target, key press)",
+        "Multi-notification support"
+    ],
+    "download": ""
+}
